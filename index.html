@@ -156,14 +156,18 @@ nav a{padding:13px 8px}
 .float a{background:var(--red);color:#fff}
 .bar i,.flow li::before{background:var(--red)}
 :focus-visible{outline-color:var(--red)}
-header :focus-visible,.hero :focus-visible,.split :focus-visible,.beat :focus-visible,.end :focus-visible{outline-color:#fff}
+header :focus-visible,.hero :focus-visible,.split :focus-visible,.beat :focus-visible{outline-color:#fff}
 .sun{background:#ffdc7c}
 .sun .head p{color:#5c3a22}
 .stairs li:nth-child(n){color:var(--ink)}
 .stairs li:nth-child(1){background:#fff0bf}.stairs li:nth-child(2){background:#ffdc7c}.stairs li:nth-child(3){background:#ffc06a}
 .stairs li:nth-child(4){background:var(--red);color:#fff}.stairs li:nth-child(5){background:#8f2226;color:#fff}
-.end{background:#b3302a}
-.end p{color:#fff0dc}
+.end{background:#ffe3d0}
+.end p{color:var(--sub)}
+.end .btns{align-items:center}
+.end .big{min-height:66px;padding:0 40px;font-size:21px;background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 8px 22px #c5352d47}
+.end .btn.line{border-color:var(--navy);color:var(--navy)}
+.tel{white-space:nowrap}
 </style>
 </head>
 <body id="top">
@@ -279,7 +283,7 @@ header :focus-visible,.hero :focus-visible,.split :focus-visible,.beat :focus-vi
 <section class="band"><div class="wrap">
   <div class="head"><h2>시작은 체험 수업부터</h2></div>
   <ol class="flow">
-    <li><h3>문의</h3><p>영어가 필요한 이유와 목표를 알려 주세요.</p></li>
+    <li><h3>문의</h3><p><a href="tel:010-2817-8122">010-2817-8122</a>로 영어가 필요한 이유와 목표를 알려 주세요.</p></li>
     <li><h3>체험 수업</h3><p>말하기 수준을 진단하고 플래너의 관리도 확인합니다.</p></li>
     <li><h3>맞춤 안내</h3><p>수준별 커리큘럼을 안내하고 맞는 선생님을 연결합니다.</p></li>
     <li><h3>훈련 시작</h3><p>1:1 수업과 섀도잉을 플래너와 함께 이어 갑니다.</p></li>
@@ -293,35 +297,35 @@ header :focus-visible,.hero :focus-visible,.split :focus-visible,.beat :focus-vi
     <details><summary>여러 명이 함께 듣는 수업인가요?</summary><p>아닙니다. 원어민 선생님과 1:1로 진행하는 맞춤 수업입니다.</p></details>
     <details><summary>플래너는 어떤 일을 하나요?</summary><p>수강생 관리와 동기부여, 목적에 맞는 커리큘럼 안내, 콘텐츠 활용과 훈련 방법 안내를 맡습니다. 원어민 선생님과 플래너 두 사람이 수강생 한 명을 돕는 구조입니다.</p></details>
     <details><summary>섀도잉이 무엇인가요?</summary><p>원어민의 말을 들으면서 그림자처럼 바로 따라 말하는 훈련입니다. 발음뿐 아니라 억양, 강세, 끊어 읽는 호흡을 함께 익힙니다.</p></details>
-    <details><summary>수강료와 수업 시간은 어떻게 되나요?</summary><p>목표와 커리큘럼에 따라 상담에서 안내해 드립니다. 블로그로 문의해 주세요.</p></details>
+    <details><summary>수강료와 수업 시간은 어떻게 되나요?</summary><p>목표와 커리큘럼에 따라 상담에서 안내해 드립니다. <a href="tel:010-2817-8122">010-2817-8122</a>로 문의해 주세요.</p></details>
   </div>
 </div></section>
 
-<section class="band dark end"><div class="wrap">
+<section class="band end"><div class="wrap">
   <h2>오늘 한 문장부터, 소리 내어 시작하세요</h2>
   <p>지금 내 말하기 수준이 궁금하다면 체험 수업에서 확인해 보세요.</p>
-  <div class="btns"><a class="btn" data-link="contact" href="https://blog.naver.com/martin6119">체험 수업 문의하기</a><a class="btn line" href="#check">내 실력 진단하기</a></div>
+  <div class="btns"><a class="btn big" href="#check">내 실력 진단하기</a><a class="btn line" data-link="contact" href="tel:010-2817-8122">체험 수업 문의 <span class="tel">&nbsp;010-2817-8122</span></a></div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <a class="logo" href="#top"><span>리타영<small>리듬타는영어</small></span></a>
-  <div><p><a data-link="blog" href="https://blog.naver.com/martin6119">blog.naver.com/martin6119</a></p><p>이 페이지의 인물 사진은 AI로 만든 연출 이미지입니다.</p><p>© 2026 리타영(리듬타는영어)</p></div>
+  <div><p>상담·체험 문의 <a href="tel:010-2817-8122">010-2817-8122</a></p><p><a data-link="blog" href="https://blog.naver.com/martin6119">blog.naver.com/martin6119</a></p><p>이 페이지의 인물 사진은 AI로 만든 연출 이미지입니다.</p><p>© 2026 리타영(리듬타는영어)</p></div>
 </div></footer>
 
-<div class="float"><a data-link="contact" href="https://blog.naver.com/martin6119">상담 문의</a></div>
+<div class="float"><a data-link="contact" href="tel:010-2817-8122">상담 010-2817-8122</a></div>
 
 <script>
 {
 /* ===== 여기만 바꾸면 됩니다 =====
-   contact 에 카카오톡 채널 주소를 넣으면 「문의」 버튼이 모두 그 주소로 바뀝니다. */
+   contact 는 「문의」 버튼이 연결되는 곳입니다(전화 = tel:번호). 화면에 보이는 번호는 010-2817-8122 를 찾아 바꿉니다. */
 const LINKS = {
   blog: 'https://blog.naver.com/martin6119',
-  contact: 'https://blog.naver.com/martin6119'
+  contact: 'tel:010-2817-8122'
 };
 
 const $ = id => document.getElementById(id);
-const link = root => root.querySelectorAll('[data-link]').forEach(a => { a.href = LINKS[a.dataset.link]; a.target = '_blank'; a.rel = 'noopener'; });
+const link = root => root.querySelectorAll('[data-link]').forEach(a => { a.href = LINKS[a.dataset.link]; if (a.href.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; } });
 link(document);
 
 const nav = $('nav'), menu = $('menu');
@@ -392,7 +396,7 @@ const draw = focus => {
     if (n) q.querySelector('.back').onclick = () => { ans.pop(); draw(true); };
   } else {
     const sum = ans.reduce((a, b) => a + b, 0), r = RESULT.find(r => sum <= r[0]);
-    q.innerHTML = `${bar}<h3 tabindex="-1">${r[1]} 단계부터 시작해 보세요</h3><p>${r[2]}<br>간단한 자가 진단이며, 정확한 수준은 체험 수업에서 확인합니다.</p><div class="btns"><a class="btn" data-link="contact">체험 수업 문의하기</a><button class="btn line">다시 하기</button></div>`;
+    q.innerHTML = `${bar}<h3 tabindex="-1">${r[1]} 단계부터 시작해 보세요</h3><p>${r[2]}<br>간단한 자가 진단이며, 정확한 수준은 체험 수업에서 확인합니다.</p><div class="btns"><a class="btn" data-link="contact">체험 수업 문의 010-2817-8122</a><button class="btn line">다시 하기</button></div>`;
     link(q);
     q.querySelector('button').onclick = () => { ans = []; draw(true); };
   }
