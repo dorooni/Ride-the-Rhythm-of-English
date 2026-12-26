@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>리타영 - 리듬타는영어</title>
+<meta name="description" content="리타영(리듬타는영어)은 원어민 1:1 맞춤 수업과 플래너 관리로 영어를 듣고 따라 말하는 회화 훈련입니다. 체험 수업에서 말하기 수준부터 확인하세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="리타영 - 리듬타는영어">
+<meta property="og:description" content="원어민 1:1 맞춤 수업과 플래너 관리로 듣고 따라 말하는 영어회화">
+<meta name="theme-color" content="#1b1f4b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1f4b'/%3E%3Cg fill='%23ff7a59'%3E%3Crect x='6' y='13' width='4' height='7' rx='2'/%3E%3Crect x='12' y='6' width='4' height='20' rx='2'/%3E%3Crect x='18' y='11' width='4' height='11' rx='2'/%3E%3Crect x='24' y='8' width='4' height='16' rx='2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light;--navy:#1b1f4b;--deep:#12153a;--coral:#ff7a59;--coral-ink:#c23c1b;--peach:#ffefe8;--ink:#1c1e33;--sub:#565a73;--line:#dfe0ea}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.28;letter-spacing:-.025em;font-weight:800;text-wrap:balance}
+h3{font-size:21px;line-height:1.4;letter-spacing:-.015em}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1160px;margin:auto}
+.band{padding:clamp(64px,8vw,112px) max(5vw,20px)}
+.dark{background:var(--navy);color:#fff}
+.peach{background:var(--peach)}
+.head{max-width:680px;margin:0 auto clamp(32px,4vw,52px);text-align:center}
+.head p{margin-top:14px;color:var(--sub)}
+.dark .head p{color:#c9cbe4}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;border:2px solid var(--coral);background:var(--coral);color:var(--deep);font-weight:700;text-decoration:none;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn.line{background:transparent;border-color:#ffffff80;color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+
+header{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff;padding:0 max(5vw,20px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;font-size:21px;line-height:1.1}
+.logo small{display:block;font-size:13px;font-weight:500;color:#c9cbe4;margin-top:3px}
+nav{display:flex;gap:6px}
+nav a{padding:11px 13px;text-decoration:none;font-size:16px;font-weight:500;border-radius:8px}
+nav a:hover{background:#ffffff1a}
+#menu{display:none;background:none;border:1px solid #ffffff66;color:#fff;border-radius:8px;min-height:44px;padding:0 15px;font-size:16px}
+
+.hero{position:relative;background:var(--deep);color:#fff;overflow:hidden}
+.hero img{position:absolute;right:0;top:0;width:72%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep) 30%,#12153ae0 44%,#12153a40 68%,#12153a26)}
+.hero .wrap{position:relative;z-index:1;min-height:min(620px,calc(100vh - 68px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:64px 0}
+.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.2;letter-spacing:-.035em;font-weight:800}
+.hero p{margin:20px 0 34px;font-size:clamp(18px,1.8vw,22px);color:#e3e4f3;max-width:23em}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:center}
+.facts b{display:block;font-size:clamp(34px,4.4vw,52px);line-height:1.15;color:var(--navy);letter-spacing:-.03em}
+.facts span{color:var(--sub);font-size:16px}
+
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.split>img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:20px}
+.talk{display:grid;gap:14px;margin-top:30px}
+.talk p{padding:17px 21px;border-radius:18px 18px 18px 4px;background:#fff;color:var(--ink);font-weight:600;justify-self:start}
+.talk p:nth-child(2){justify-self:end;border-radius:18px 18px 4px 18px;background:var(--coral);color:var(--deep)}
+.answer{margin-top:28px;color:#dcdef0;font-size:18px}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 28px}
+.card p{margin-top:10px;color:var(--sub)}
+.peach .card{border-color:#f6d5c8}
+.say{text-align:center}
+.say big{display:block;font-size:66px;line-height:1.15;font-weight:800;color:var(--navy);letter-spacing:-.04em}
+.say big i{font-style:normal;color:var(--coral)}
+.say h3{margin-top:12px}
+
+.beat{background:var(--deep);border-radius:24px;padding:clamp(24px,4vw,48px);text-align:center}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tabs button{min-height:46px;padding:0 19px;border-radius:99px;border:1px solid #ffffff59;background:none;color:#fff;font-size:16px}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:700}
+#line{display:flex;justify-content:center;align-items:flex-end;gap:clamp(3px,1vw,12px);min-height:190px;margin-top:22px}
+#line div{flex:0 1 auto;font-weight:600;font-size:clamp(15px,2.2vw,25px);color:#b9bce0;transition:color .12s}
+#line div::before{content:"";display:block;width:clamp(12px,2.6vw,30px);height:26px;margin:0 auto 12px;border-radius:99px;background:#4b5096;transition:background .12s}
+#line .s{color:#fff;font-weight:800}
+#line .s::before{height:112px;background:var(--coral)}
+#line .on{color:#ffd9cd}
+#line .on::before{background:#fff}
+#mean{margin:20px 0 26px;color:#c9cbe4}
+.beat .btns{justify-content:center}
+#voice{color:#ffd9cd;font-size:15px}
+#voice:not(:empty){margin-top:16px}
+
+.photo{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.photo div{padding:24px 26px 28px}
+.photo p{margin-top:8px;color:var(--sub)}
+
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end}
+.stairs li{background:var(--navy);color:#fff;border-radius:16px;padding:22px 20px;display:flex;flex-direction:column}
+.stairs li:nth-child(1){min-height:180px}.stairs li:nth-child(2){min-height:216px}.stairs li:nth-child(3){min-height:252px}.stairs li:nth-child(4){min-height:288px}.stairs li:nth-child(5){min-height:324px}
+.stairs li:nth-child(even){background:var(--coral);color:var(--deep)}
+.stairs b{font-size:22px}
+.stairs span{margin-top:8px;font-size:16px;line-height:1.55}
+.note{margin-top:20px;text-align:center;color:var(--sub);font-size:16px}
+
+.quiz{max-width:760px;margin:auto;background:#fff;color:var(--ink);border-radius:22px;padding:clamp(24px,4vw,44px)}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:24px}
+.bar i{display:block;height:100%;background:var(--coral);transition:width .25s}
+.quiz h3{font-size:24px}
+.quiz h3:focus{outline:0}
+.opts{display:grid;gap:10px;margin-top:20px}
+.opts button{min-height:56px;text-align:left;padding:13px 20px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.opts button:hover{border-color:var(--coral);background:var(--peach)}
+.quiz .back{margin-top:16px;min-height:44px;border:0;background:none;color:var(--sub);text-decoration:underline;padding:0 4px}
+.quiz p{margin:12px 0 24px;color:var(--sub)}
+.quiz .btn.line{border-color:var(--navy);color:var(--navy)}
+
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid var(--navy)}
+.flow li{position:relative;padding:30px 24px 0 0}
+.flow li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--coral);border:3px solid #fff;box-shadow:0 0 0 2px var(--navy);box-sizing:border-box}
+.flow p{margin-top:8px;color:var(--sub);font-size:16px}
+
+.faq{max-width:800px;margin:auto}
+details{border-bottom:1px solid #eec9bb}
+summary{cursor:pointer;padding:22px 4px;font-weight:700;font-size:18px}
+details p{padding:0 4px 24px;color:#4a4d66}
+
+.end{text-align:center}
+.end p{margin:16px 0 32px;color:#dcdef0}
+.end .btns{justify-content:center}
+footer{background:var(--deep);color:#c9cbe4;padding:38px max(5vw,20px) 96px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}
+footer .logo{color:#fff}
+.float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:18px;z-index:8;display:grid;gap:10px;justify-items:end}
+.float a{display:grid;place-items:center;min-height:50px;padding:0 20px;border-radius:99px;background:var(--coral);color:var(--deep);font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 4px 16px #12153a40}
+
+@media(max-width:860px){
+#menu{display:block}
+nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--deep);flex-direction:column;padding:8px 20px 20px;border-top:1px solid #ffffff26}
+nav.open{display:flex}
+nav a{padding:13px 8px}
+.g3,.split{grid-template-columns:minmax(0,1fr)}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 18px}
+.hero img{width:100%;height:58%;object-position:52% 20%}
+.hero::after{background:linear-gradient(180deg,#12153a1a 15%,var(--deep) 56%)}
+.hero .wrap{min-height:640px;justify-content:flex-end;padding:300px 0 52px}
+.stairs{grid-template-columns:minmax(0,1fr)}
+.stairs li,.stairs li:nth-child(n){min-height:0}
+.stairs li:nth-child(1){margin-right:32%}.stairs li:nth-child(2){margin-right:24%}.stairs li:nth-child(3){margin-right:16%}.stairs li:nth-child(4){margin-right:8%}
+.flow{grid-template-columns:minmax(0,1fr);border-top:0;border-left:3px solid var(--navy);margin-left:8px;gap:28px}
+.flow li{padding:0 0 0 28px}
+.flow li::before{left:-10px;top:6px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+
+<header><div class="wrap">
+  <a class="logo" href="#top">
+    <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><g fill="#ff7a59"><rect x="2" y="12" width="5" height="8" rx="2.5"/><rect x="10" y="3" width="5" height="26" rx="2.5"/><rect x="18" y="10" width="5" height="12" rx="2.5"/><rect x="26" y="6" width="5" height="20" rx="2.5"/></g></svg>
+    <span>리타영<small>리듬타는영어</small></span>
+  </a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">메뉴</button>
+  <nav id="nav">
+    <a href="#method">수업 방식</a>
+    <a href="#course">커리큘럼</a>
+    <a href="#check">내 실력 진단</a>
+    <a href="#faq">자주 묻는 질문</a>
+    <a data-link="blog" href="https://blog.naver.com/martin6119">블로그</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero band" style="padding-block:0">
+  <img src="images/hero.jpg" alt="회의실에서 동료들과 웃으며 이야기하는 사람" width="1344" height="756">
+  <div class="wrap">
+    <h1>리듬을 타면<br>영어가 나온다</h1>
+    <p>문장을 외우는 대신 듣고 따라 말하며 입에 붙이는 영어회화, 리타영입니다.</p>
+    <div class="btns"><a class="btn" href="#check">내 실력 진단하기</a><a class="btn line" href="#course">커리큘럼 보기</a></div>
+  </div>
+</section>
+
+<section class="band" style="padding-block:clamp(44px,5vw,68px)"><div class="wrap facts">
+  <div><b>1:1</b><span>원어민 맞춤 수업</span></div>
+  <div><b>2:1</b><span>플래너와 원어민이 함께 관리</span></div>
+  <div><b>3가지</b><span>원어민 선생님 자격 조건</span></div>
+  <div><b>체험 먼저</b><span>말하기 수준부터 진단</span></div>
+</div></section>
+
+<section class="band dark"><div class="wrap split">
+  <img src="images/practice.jpg" alt="방에서 종이를 들고 소리 내어 말하기 연습을 하는 사람" width="1344" height="756" loading="lazy">
+  <div>
+    <h2>읽으면 아는 문장인데, 왜 말로는 안 나올까요?</h2>
+    <div class="talk">
+      <p lang="en">So, what do you think?</p>
+      <p lang="en">Um… I think… uh…</p>
+    </div>
+    <p class="answer">눈으로 이해한 문장과 입으로 해 본 문장은 다릅니다. 말하기는 소리 내어 반복한 만큼 편해집니다.</p>
+  </div>
+</div></section>
+
+<section class="band peach"><div class="wrap">
+  <div class="head"><h2>오래 공부해도 말이 늘지 않는 이유</h2><p>노력이 부족해서가 아니라, 말하는 연습이 빠져 있었을 수 있습니다.</p></div>
+  <div class="g3">
+    <div class="card"><h3>문제 풀이로만 배웠다</h3><p>영어는 시험 과목이기 전에 언어입니다. 답을 고르는 연습만으로는 대화 속도를 따라가기 어렵습니다.</p></div>
+    <div class="card"><h3>내가 말할 시간이 적었다</h3><p>여럿이 함께 듣는 수업에서는 입을 열 기회가 나뉩니다. 리타영은 1대 다수로 수업하지 않습니다.</p></div>
+    <div class="card"><h3>중간에 자꾸 끊겼다</h3><p>혼자 하면 바쁜 날부터 쉬게 됩니다. 말하기는 쉬지 않고 이어 가는 꾸준함이 중요합니다.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="method"><div class="wrap">
+  <div class="head"><h2>리타영은 이렇게 훈련합니다</h2><p>듣기, 따라 말하기, 대화하기를 한 흐름으로 잇습니다.</p></div>
+  <div class="g3">
+    <div class="card say"><big>[<i>리</i>]듬</big><h3>리듬으로 듣고</h3><p>단어를 하나씩 해석하기 전에, 문장의 강세와 호흡을 통째로 듣습니다.</p></div>
+    <div class="card say"><big>[<i>타</i>]고</big><h3>소리를 타고 말하고</h3><p>원어민의 소리에 바로 이어 따라 말하는 섀도잉으로 입에 붙입니다.</p></div>
+    <div class="card say"><big>[<i>영</i>]어</big><h3>영어로 대화합니다</h3><p>익힌 문장을 원어민 선생님과의 1:1 수업에서 내 이야기로 바꿔 씁니다.</p></div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <div class="head"><h2>영어의 리듬, 직접 따라 해 보세요</h2><p>긴 막대는 힘주어 길게, 짧은 막대는 가볍게 넘어갑니다.</p></div>
+  <div class="beat">
+    <div class="tabs" id="tabs"></div>
+    <div id="line" lang="en"></div>
+    <p id="mean"></p>
+    <div class="btns"><button class="btn" id="play">들어 보기</button><button class="btn line" id="slow">천천히 듣기</button></div>
+    <p id="voice" role="status"></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><h2>끝까지 이어 가도록 돕는 세 가지</h2></div>
+  <div class="g3">
+    <div class="card"><h3>자격을 갖춘 원어민 선생님</h3><p>영어교육 전공, 영어 전문 교사 자격증, 외국인 대상 교육 경험을 모두 갖춘 선생님이 수업합니다. 성향과 커리큘럼에 맞춰 연결해 드립니다.</p></div>
+    <div class="card"><h3>곁에서 챙기는 플래너</h3><p>선생님과 별도로 플래너가 함께합니다. 목적에 맞는 커리큘럼 안내, 콘텐츠 활용법, 꾸준히 하기 위한 동기부여를 맡습니다.</p></div>
+    <div class="card"><h3>수준에 맞춘 섀도잉</h3><p>수준에 따라 미국 드라마와 애니메이션 등을 활용합니다. 실제 대화의 속도와 억양을 따라 하며 익힙니다.</p></div>
+  </div>
+</div></section>
+
+<section class="band peach"><div class="wrap">
+  <div class="head"><h2>영어가 필요한 이유에 맞춰 배웁니다</h2></div>
+  <div class="g3">
+    <div class="photo"><img src="images/work.jpg" alt="서재 책상에 앉아 이야기하는 직장인" width="1344" height="756" loading="lazy"><div><h3>직장과 면접</h3><p>실전에서 바로 쓰는 비즈니스 회화, 이직·입학·취업 영어 면접, 외항사 승무원 준비</p></div></div>
+    <div class="photo"><img src="images/travel.jpg" alt="여행 가방에 짐을 싸는 모습" width="1344" height="756" loading="lazy"><div><h3>여행과 해외 생활</h3><p>해외여행, 유학, 워킹홀리데이를 앞두고 필요한 말하기 준비</p></div></div>
+    <div class="photo"><img src="images/daily.jpg" alt="식탁에서 공책을 펴고 공부하는 사람" width="1344" height="756" loading="lazy"><div><h3>처음부터 다시</h3><p>오랜만에 영어를 시작하는 직장인과 주부를 위한 기초 회화</p></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="course"><div class="wrap">
+  <div class="head"><h2>기초와 중급 사이도 촘촘하게</h2><p>세 단계로 뭉뚱그리지 않고 더 잘게 나눠, 지금 필요한 단계부터 시작합니다.</p></div>
+  <ol class="stairs">
+    <li><b>기초</b><span>인사와 짧은 문장부터 소리 내어 말하기</span></li>
+    <li><b>초중급</b><span>자주 쓰는 패턴으로 내 일상 말하기</span></li>
+    <li><b>중급</b><span>질문을 주고받으며 대화 이어 가기</span></li>
+    <li><b>중상급</b><span>의견과 이유를 덧붙여 자세히 말하기</span></li>
+    <li><b>상급</b><span>업무와 토론에서 자연스럽게 표현하기</span></li>
+  </ol>
+  <p class="note">단계별 예시입니다. 실제 커리큘럼은 체험 수업에서 수준을 확인한 뒤 안내합니다.</p>
+</div></section>
+
+<section class="band dark" id="check"><div class="wrap">
+  <div class="head"><h2>내 실력 진단하기</h2><p>네 가지 질문으로 어디서 시작하면 좋을지 가볍게 확인해 보세요.</p></div>
+  <div class="quiz" id="quiz"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><h2>시작은 체험 수업부터</h2></div>
+  <ol class="flow">
+    <li><h3>문의</h3><p>영어가 필요한 이유와 목표를 알려 주세요.</p></li>
+    <li><h3>체험 수업</h3><p>말하기 수준을 진단하고 플래너의 관리도 확인합니다.</p></li>
+    <li><h3>맞춤 안내</h3><p>수준별 커리큘럼을 안내하고 맞는 선생님을 연결합니다.</p></li>
+    <li><h3>훈련 시작</h3><p>1:1 수업과 섀도잉을 플래너와 함께 이어 갑니다.</p></li>
+  </ol>
+</div></section>
+
+<section class="band peach" id="faq"><div class="wrap">
+  <div class="head"><h2>자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details open><summary>영어를 거의 못해도 시작할 수 있나요?</summary><p>네. 기초 회화부터 안내합니다. 체험 수업에서 지금의 말하기 수준을 먼저 확인한 뒤 맞는 단계를 정합니다.</p></details>
+    <details><summary>여러 명이 함께 듣는 수업인가요?</summary><p>아닙니다. 원어민 선생님과 1:1로 진행하는 맞춤 수업입니다.</p></details>
+    <details><summary>플래너는 어떤 일을 하나요?</summary><p>수강생 관리와 동기부여, 목적에 맞는 커리큘럼 안내, 콘텐츠 활용과 훈련 방법 안내를 맡습니다. 원어민 선생님과 플래너 두 사람이 수강생 한 명을 돕는 구조입니다.</p></details>
+    <details><summary>섀도잉이 무엇인가요?</summary><p>원어민의 말을 들으면서 그림자처럼 바로 따라 말하는 훈련입니다. 발음뿐 아니라 억양, 강세, 끊어 읽는 호흡을 함께 익힙니다.</p></details>
+    <details><summary>수강료와 수업 시간은 어떻게 되나요?</summary><p>목표와 커리큘럼에 따라 상담에서 안내해 드립니다. 블로그로 문의해 주세요.</p></details>
+  </div>
+</div></section>
+
+<section class="band dark end"><div class="wrap">
+  <h2>오늘 한 문장부터, 소리 내어 시작하세요</h2>
+  <p>지금 내 말하기 수준이 궁금하다면 체험 수업에서 확인해 보세요.</p>
+  <div class="btns"><a class="btn" data-link="contact" href="https://blog.naver.com/martin6119">체험 수업 문의하기</a><a class="btn line" href="#check">내 실력 진단하기</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#top"><span>리타영<small>리듬타는영어</small></span></a>
+  <div><p><a data-link="blog" href="https://blog.naver.com/martin6119">blog.naver.com/martin6119</a></p><p>이 페이지의 인물 사진은 AI로 만든 연출 이미지입니다.</p><p>© 2026 리타영(리듬타는영어)</p></div>
+</div></footer>
+
+<div class="float"><a data-link="contact" href="https://blog.naver.com/martin6119">상담 문의</a></div>
+
+<script>
+{
+/* ===== 여기만 바꾸면 됩니다 =====
+   contact 에 카카오톡 채널 주소를 넣으면 「문의」 버튼이 모두 그 주소로 바뀝니다. */
+const LINKS = {
+  blog: 'https://blog.naver.com/martin6119',
+  contact: 'https://blog.naver.com/martin6119'
+};
+
+const $ = id => document.getElementById(id);
+const link = root => root.querySelectorAll('[data-link]').forEach(a => { a.href = LINKS[a.dataset.link]; a.target = '_blank'; a.rel = 'noopener'; });
+link(document);
+
+const nav = $('nav'), menu = $('menu');
+const setMenu = open => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); menu.textContent = open ? '닫기' : '메뉴'; };
+menu.onclick = () => setMenu(!nav.classList.contains('open'));
+nav.onclick = () => setMenu(false);
+
+/* 리듬 연습: * 가 붙은 음절이 강세 */
+const LINES = [
+  { name: '카페에서', text: 'Can I get a cup of coffee?', beat: 'Can I *get a *cup of *cof fee?', mean: '커피 한 잔 주시겠어요?' },
+  { name: '회의에서', text: 'Could you say that again?', beat: 'Could you *say that a *gain?', mean: '다시 한번 말씀해 주시겠어요?' },
+  { name: '여행에서', text: 'How do I get to the station?', beat: '*How do I *get to the *sta tion?', mean: '역까지 어떻게 가나요?' }
+];
+let cur = 0, timers = [];
+const synth = window.speechSynthesis;
+const stop = () => { timers.forEach(clearTimeout); timers = []; if (synth) synth.cancel(); document.querySelectorAll('#line .on').forEach(e => e.classList.remove('on')); };
+const show = i => {
+  stop(); cur = i;
+  $('tabs').innerHTML = LINES.map((l, n) => `<button aria-pressed="${n === i}">${l.name}</button>`).join('');
+  [...$('tabs').children].forEach((b, n) => b.onclick = () => { show(n); $('tabs').children[n].focus(); });
+  $('line').innerHTML = LINES[i].beat.split(' ').map(w => `<div${w[0] === '*' ? ' class="s"' : ''}>${w.replace('*', '')}</div>`).join('');
+  $('mean').textContent = LINES[i].mean;
+};
+const sweep = rate => {
+  let t = 0;
+  [...$('line').children].forEach(e => {
+    const d = (e.classList.contains('s') ? 290 : 150) / rate;
+    timers.push(setTimeout(() => e.classList.add('on'), t), setTimeout(() => e.classList.remove('on'), t + d));
+    t += d;
+  });
+};
+const play = rate => {
+  stop(); $('voice').textContent = '';
+  if (!synth) { $('voice').textContent = '이 브라우저는 음성 재생을 지원하지 않아 리듬만 보여 드립니다.'; return sweep(rate); }
+  const u = new SpeechSynthesisUtterance(LINES[cur].text);
+  u.lang = 'en-US'; u.rate = rate;
+  const v = synth.getVoices().find(v => v.lang.replace('_', '-') === 'en-US');
+  if (v) u.voice = v;
+  u.onstart = () => sweep(rate);
+  u.onerror = e => { if (e.error !== 'canceled' && e.error !== 'interrupted') { $('voice').textContent = '음성을 재생하지 못해 리듬만 보여 드립니다.'; sweep(rate); } };
+  synth.speak(u);
+};
+$('play').onclick = () => play(.95);
+$('slow').onclick = () => play(.6);
+show(0);
+
+/* 간단 진단 */
+const QS = [
+  ['외국인이 길을 물어본다면?', ['당황해서 말이 나오지 않는다', '단어 몇 개로 답한다', '짧은 문장으로 설명한다', '막힘없이 안내한다']],
+  ['내 주말을 영어로 이야기한다면?', ['한 문장도 어렵다', '두세 문장은 만들 수 있다', '시간 순서대로 말할 수 있다', '느낌과 이유까지 덧붙인다']],
+  ['미국 드라마를 자막 없이 본다면?', ['거의 들리지 않는다', '아는 단어만 들린다', '대략의 흐름은 따라간다', '대부분 이해한다']],
+  ['영어로 의견을 물어 오면?', ['대답을 피하고 싶다', '좋다, 싫다 정도로 답한다', '이유를 한 가지 말한다', '예를 들어 가며 설명한다']]
+];
+const RESULT = [
+  [2, '기초', '짧은 문장을 소리 내어 말하는 것부터 시작해 보세요. 많이 아는 것보다 매일 입을 여는 습관이 먼저입니다.'],
+  [5, '초중급', '아는 단어는 있지만 문장으로 잇는 데 시간이 걸리는 단계입니다. 자주 쓰는 패턴을 섀도잉으로 입에 붙여 보세요.'],
+  [8, '중급', '기본 대화는 가능한 단계입니다. 질문을 주고받으며 대화를 길게 이어 가는 연습이 도움이 됩니다.'],
+  [10, '중상급', '의사소통이 편한 단계입니다. 이유와 예시를 덧붙여 더 자세히 말하는 연습을 해 보세요.'],
+  [12, '상급', '자연스러운 표현과 억양을 다듬을 단계입니다. 업무나 토론처럼 목적이 뚜렷한 주제로 연습해 보세요.']
+];
+let ans = [];
+const draw = focus => {
+  const q = $('quiz'), n = ans.length;
+  const bar = `<div class="bar"><i style="width:${n / QS.length * 100}%"></i></div>`;
+  if (n < QS.length) {
+    q.innerHTML = `${bar}<h3 tabindex="-1">${QS[n][0]}</h3><div class="opts">${QS[n][1].map(o => `<button>${o}</button>`).join('')}</div>${n ? '<button class="back">이전 질문</button>' : ''}`;
+    q.querySelectorAll('.opts button').forEach((b, i) => b.onclick = () => { ans.push(i); draw(true); });
+    if (n) q.querySelector('.back').onclick = () => { ans.pop(); draw(true); };
+  } else {
+    const sum = ans.reduce((a, b) => a + b, 0), r = RESULT.find(r => sum <= r[0]);
+    q.innerHTML = `${bar}<h3 tabindex="-1">${r[1]} 단계부터 시작해 보세요</h3><p>${r[2]}<br>간단한 자가 진단이며, 정확한 수준은 체험 수업에서 확인합니다.</p><div class="btns"><a class="btn" data-link="contact">체험 수업 문의하기</a><button class="btn line">다시 하기</button></div>`;
+    link(q);
+    q.querySelector('button').onclick = () => { ans = []; draw(true); };
+  }
+  if (focus) q.querySelector('h3').focus({ preventScroll: true });
+};
+draw();
+}
+</script>
+</body>
+</html>
